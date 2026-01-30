@@ -1,0 +1,8 @@
+echo "__pycache__/
+venv/
+*.pyc
+.env
+*.log
+logs/
+data/
+" > .gitignore
